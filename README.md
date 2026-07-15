@@ -20,7 +20,7 @@
 - Scalable Web Applications
 - Backend & API Development
 - Modern Frontend (React)
-- Database Management (MongoDB)
+- Database Management (MongoDB/Postgres)
 - System Design Fundamentals
 
 
